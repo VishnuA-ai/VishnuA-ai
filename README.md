@@ -1,82 +1,94 @@
+<!--
+  VishnuA-ai profile README — electric blue edition
+  Live statistics are rendered from GitHub-backed services; no metrics are hard-coded.
+-->
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06101f,50:09294a,100:00c8ff&height=8&section=header" width="100%" alt="" />
+  <br/>
+
+  <img src="https://raw.githubusercontent.com/VishnuA-ai/VishnuA-ai/profile/electric-blue-v2/assets/hero.svg" width="100%" alt="Vishnu A — Applied AI Engineer and Agentic AI Builder" />
+
+  <p>
+    <a href="https://github.com/VishnuA-ai"><img src="https://img.shields.io/badge/GitHub-VishnuA--ai-07182c?style=for-the-badge&logo=github&logoColor=58d8ff" alt="GitHub"/></a>
+    <a href="https://www.linkedin.com/in/vishnuaitech"><img src="https://img.shields.io/badge/LinkedIn-vishnuaitech-07182c?style=for-the-badge&logo=linkedin&logoColor=58d8ff" alt="LinkedIn"/></a>
+    <a href="mailto:ayyappanvishnu74@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-07182c?style=for-the-badge&logo=gmail&logoColor=58d8ff" alt="Email"/></a>
+  </p>
+</div>
+
+## <img src="https://img.shields.io/badge/01-ABOUT-07182c?style=flat-square&labelColor=07182c&color=00bfff" alt="01 About"/>
+
+I'm **Vishnu A**, an Artificial Intelligence & Data Science undergraduate at Karpagam Academy of Higher Education, Coimbatore, India. I build practical AI products with a focus on **Agentic AI, LLM applications, RAG systems and applied machine learning**.
+
+- Building multi-agent systems and AI-powered products.
+- Exploring LLMOps, MLOps, model serving and production AI workflows.
+- Interested in turning research ideas into useful, reliable software.
+- Founder of **Techvyn Builders** — an early-stage community and edtech initiative.
+
+## <img src="https://img.shields.io/badge/02-ENGINEERING_STACK-07182c?style=flat-square&labelColor=07182c&color=00bfff" alt="02 Engineering stack"/>
+
 <div align="center">
 
-<img src="assets/hero.svg" alt="Vishnu A — Prompt Engineer, LLM and AI Agent Developer" width="100%"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,js,nodejs,docker,kubernetes,aws,git,github,postgres,mysql,linux&theme=dark" alt="Technology stack" />
 
 </div>
 
-## ✦ About
+**Focus areas:** Python · FastAPI · LLMs · RAG · Agentic AI · Computer Vision · NLP · AWS · Docker · REST APIs
 
-Hi, I'm **Vishnu A** — an AI & Data Science undergraduate and founder of **Skandix**, based in Coimbatore, India.
-I specialise in prompt engineering and LLM-integrated systems: RAG pipelines, multi-agent workflows and AI products that ship end-to-end.
+## <img src="https://img.shields.io/badge/03-FEATURED_PROJECTS-07182c?style=flat-square&labelColor=07182c&color=00bfff" alt="03 Featured projects"/>
 
-- 🎓 B.Tech in Artificial Intelligence & Data Science, Karpagam Academy of Higher Education (2024–2028)
-- 🔭 Currently building: **SentinelAI** and a **Dubai Real Estate Multi-Agent Assistant**
-- 🧠 Focus: LangChain, LangGraph, MCP, RAG and multi-agent orchestration
-- 💬 Ask me about: prompt design, agent architectures, LLM-powered products
-
-## ✦ Selected Projects
-
-| Project | What it does | Stack | Status |
-|---|---|---|---|
-| **ContextFlow** — Multi-Agent AI Consensus Engine | Cryptographic consensus layer that detects and prevents hallucinations in multi-agent systems using SHA-256 state vectors and dynamic consensus protocols. Includes a Strands-based research pipeline (Scout, Critic, Synthesis) on AWS Bedrock. | Strands Agents SDK, FastAPI, React, TypeScript, AWS Bedrock, SHA-256 | Aug 2026 |
-| **SentinelAI** — Industrial Safety Intelligence Platform | Real-time object detection, person tracking and pose estimation for proactive hazard monitoring, with near-miss prediction, risk scoring and an LLM copilot for querying safety events. | Computer Vision, Python, OpenCV, YOLOv8, Ollama | Ongoing |
-| **Dubai Real Estate Multi-Agent Assistant** | 4-agent LLM workflow for end-to-end real estate assistance, with distinct prompt roles per agent and reliable handoffs across long conversations. | LLM Agents, Prompt Engineering, Python | Ongoing |
-| **PlaceMateAI** — Placement Preparation Platform | Full-stack platform with AI voice HR interview simulation, 1000+ LLM-generated domain Q&As and ML-powered career roadmaps, serving real students. | Full-Stack, Python, LLM Integration | Jun 2026 · [Repo](https://github.com/VishnuA-ai/Placemate-Ai) |
-
-## ✦ Experience
-
-| Role | Organisation | Period |
-|---|---|---|
-| Trainee AI Engineer | Skandix | Jun 2026 – Jul 2026 |
-| Data Analyst Intern | Gateway Solutions | Jan 2026 – Feb 2026 |
-
-## ✦ Skills
-
-| Category | Technologies |
+| Project | Engineering focus |
 |---|---|
-| **Prompt Engineering & LLMs** | Prompt Design, System Prompts, RAG, Vector Embeddings, LLM Integration (OpenAI/Ollama), AI Agents, Multi-Agent Orchestration, HuggingFace Transformers |
-| **AI & Machine Learning** | Machine Learning, Deep Learning, NLP, BERT, Computer Vision, YOLOv8, Sentiment Analysis, Pose Estimation |
-| **Data Science** | Data Analysis, EDA, Feature Engineering, Data Visualization, Predictive Modelling, Business Intelligence |
-| **Programming** | Python, JavaScript, SQL, HTML/CSS |
-| **Frameworks & Libraries** | TensorFlow, Keras, Scikit-learn, OpenCV, MediaPipe, NLTK, NumPy, Pandas, Flask, React |
-| **Databases & Tools** | MySQL, SQLite, Power BI, Git, GitHub, Docker, Jupyter, Google Colab, VS Code, Streamlit Cloud, GCP, AWS Bedrock |
-
-## ✦ Certifications
-
-| Certification | Issuer |
-|---|---|
-| Introduction to Model Context Protocol | Anthropic |
-| Claude Code in Action | Anthropic |
-| Introduction to Agent Skills | Anthropic |
-| Gen AI 101 | FutureSkills Prime / NASSCOM IT-ITeS SSC |
-| Generative AI Fluency | FutureSkills Prime / NASSCOM IT-ITeS SSC |
-| Data Science · Power BI for Data Analysis | Infosys Springboard (Oct 2025) |
-| GenAI Powered Data Analytics | Tata Group · Forage (Feb 2026) |
-| Technology Risk Simulation | Ernst & Young · Forage (Feb 2026) |
-
-## ✦ Contribution Heatmap
+| [ContextFlow-agent](https://github.com/VishnuA-ai/ContextFlow-agent) | Multi-agent consensus engine exploring context drift detection and coordinated agent reasoning. |
+| [PDF-RAG-CHATBOT](https://github.com/VishnuA-ai/PDF-RAG-CHATBOT) | Conversational retrieval-augmented generation over PDF documents. |
+| [Sentinal-Ai](https://github.com/VishnuA-ai/Sentinal-Ai) | Computer-vision-based industrial safety and risk-monitoring project. |
+| [fabmind](https://github.com/VishnuA-ai/fabmind) | AI-focused manufacturing project. |
 
 <div align="center">
-
-<img src="https://ghchart.rshah.org/701A3D/VishnuA-ai" alt="Vishnu A's GitHub contribution graph" width="100%"/>
-
+  <a href="https://github.com/VishnuA-ai/ContextFlow-agent"><img src="https://img.shields.io/github/stars/VishnuA-ai/ContextFlow-agent?style=for-the-badge&logo=github&label=ContextFlow&color=087fbd&labelColor=07182c" alt="ContextFlow stars"/></a>
+  <a href="https://github.com/VishnuA-ai/PDF-RAG-CHATBOT"><img src="https://img.shields.io/github/stars/VishnuA-ai/PDF-RAG-CHATBOT?style=for-the-badge&logo=github&label=PDF%20RAG&color=087fbd&labelColor=07182c" alt="PDF RAG stars"/></a>
+  <a href="https://github.com/VishnuA-ai/Sentinal-Ai"><img src="https://img.shields.io/github/stars/VishnuA-ai/Sentinal-Ai?style=for-the-badge&logo=github&label=Sentinal%20AI&color=087fbd&labelColor=07182c" alt="Sentinal AI stars"/></a>
+  <a href="https://github.com/VishnuA-ai/fabmind"><img src="https://img.shields.io/github/stars/VishnuA-ai/fabmind?style=for-the-badge&logo=github&label=FabMind&color=087fbd&labelColor=07182c" alt="FabMind stars"/></a>
 </div>
 
-## ✦ GitHub Stats
+## <img src="https://img.shields.io/badge/04-GITHUB_ANALYTICS-07182c?style=flat-square&labelColor=07182c&color=00bfff" alt="04 GitHub analytics"/>
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=VishnuA-ai&show_icons=true&bg_color=190B12&title_color=E5B5C7&text_color=F8F0F3&icon_color=C77B9B&border_color=451126" alt="GitHub stats" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VishnuA-ai&layout=compact&bg_color=190B12&title_color=E5B5C7&text_color=F8F0F3&border_color=451126" alt="Top languages" width="49%"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=VishnuA-ai&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=36cfff&icon_color=36cfff&text_color=c5d8eb&ring_color=00bfff" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=VishnuA-ai&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true&title_color=087fbd&icon_color=087fbd" />
+    <img src="https://github-readme-stats.vercel.app/api?username=VishnuA-ai&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=36cfff&icon_color=36cfff&text_color=c5d8eb" height="180" alt="GitHub statistics"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=VishnuA-ai&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=36cfff&text_color=c5d8eb" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=VishnuA-ai&layout=compact&langs_count=8&theme=default&hide_border=true&title_color=087fbd" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VishnuA-ai&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=36cfff&text_color=c5d8eb" height="180" alt="Most used programming languages"/>
+  </picture>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=VishnuA-ai&theme=transparent&hide_border=true&ring=00BFFF&fire=00BFFF&currStreakLabel=36CFFF&sideLabels=9DB7CE&dates=7895AE" width="95%" alt="GitHub contribution streak"/>
+  <br/>
+  <img src="https://ghchart.rshah.org/00bfff/VishnuA-ai" width="95%" alt="GitHub contribution calendar"/>
 </div>
 
-## ✦ Let's Connect
+> **Data note:** GitHub's public profile and contribution services provide these live cards. Private contribution counts depend on your GitHub profile visibility settings and the external stats provider's supported access. Pull-request and issue counts are not hard-coded into this README.
 
-[LinkedIn](https://linkedin.com/in/vishnuaitech) · [GitHub](https://github.com/VishnuA-ai) · [Email](mailto:vishnu.jobusage@gmail.com)
+## <img src="https://img.shields.io/badge/05-CURRENT_FOCUS-07182c?style=flat-square&labelColor=07182c&color=00bfff" alt="05 Current focus"/>
+
+- Agentic AI architectures and multi-agent orchestration
+- Production-ready LLM and RAG applications
+- FastAPI, async Python and backend engineering
+- MLOps, LLMOps and AWS deployment
+
+## <img src="https://img.shields.io/badge/06-CONNECT-07182c?style=flat-square&labelColor=07182c&color=00bfff" alt="06 Connect"/>
 
 <div align="center">
+  <a href="https://www.linkedin.com/in/vishnuaitech"><img src="https://img.shields.io/badge/LinkedIn-Connect-07182c?style=for-the-badge&logo=linkedin&logoColor=36cfff" alt="LinkedIn"/></a>
+  <a href="mailto:ayyappanvishnu74@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-07182c?style=for-the-badge&logo=gmail&logoColor=36cfff" alt="Email"/></a>
+  <a href="https://github.com/VishnuA-ai"><img src="https://img.shields.io/badge/GitHub-Follow-07182c?style=for-the-badge&logo=github&logoColor=36cfff" alt="GitHub"/></a>
+</div>
 
-<img src="assets/footer.svg" alt="Build real things. Ship fast." width="100%"/>
-
+<div align="center">
+  <sub>Building useful AI. Learning in public. Shipping with purpose.</sub>
+  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c8ff,50:09294a,100:06101f&height=6&section=footer" width="100%" alt=""/>
 </div>
