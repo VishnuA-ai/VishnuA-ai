@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Vishnu A — Applied AI Engineer</title><desc id="desc">Electric-blue pixel grid profile header with portrait, name and engineering focus.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030914"/><stop offset=".55" stop-color="#071b33"/><stop offset="1" stop-color="#03101e"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00a8e8"/><stop offset=".55" stop-color="#36dcff"/><stop offset="1" stop-color="#0b78d0"/></linearGradient>
+ <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#16456a" stroke-width=".7" opacity=".7"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="portrait"><rect x="36" y="36" width="300" height="288" rx="14"/></clipPath>
+</defs>
+<rect width="1200" height="360" rx="20" fill="url(#bg)"/><rect x="1" y="1" width="1198" height="358" rx="20" fill="url(#grid)" stroke="#087db5" stroke-width="2"/>
+<path d="M20 56V20H56M1144 20h36v36M20 304v36h36M1144 340h36v-36" fill="none" stroke="#20dfff" stroke-width="4" filter="url(#glow)"/>
+<rect x="32" y="32" width="308" height="296" rx="16" fill="#061323" stroke="#0a8fc9" stroke-width="2"/>
+<image href="https://avatars.githubusercontent.com/u/281213229?v=4" x="42" y="42" width="288" height="276" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+<rect x="42" y="42" width="288" height="276" rx="10" fill="none" stroke="#39dfff" stroke-width="2"/>
+<g fill="url(#blue)" font-family="monospace" font-weight="900" letter-spacing="4"><text x="385" y="158" font-size="104">VISHNU</text></g>
+<text x="390" y="211" fill="#e4f7ff" font-family="monospace" font-size="28" font-weight="700">Applied AI Engineer | Agentic AI Builder</text>
+<text x="390" y="254" fill="#91b6ce" font-family="monospace" font-size="19">Building intelligent systems, AI agents and real-world AI products.</text>
+<circle cx="399" cy="296" r="7" fill="#18cfff"/><text x="418" y="303" fill="#c8e8f8" font-family="monospace" font-size="17">Pollachi, Tamil Nadu, India</text>
+<circle cx="718" cy="296" r="4" fill="#18cfff"/><text x="740" y="303" fill="#c8e8f8" font-family="monospace" font-size="17">github.com/VishnuA-ai</text>
+<circle cx="1000" cy="296" r="4" fill="#18cfff"/><text x="1022" y="303" fill="#c8e8f8" font-family="monospace" font-size="17">AI / ML</text>
+<rect x="365" y="326" width="790" height="2" fill="#0b4b73"/><rect x="365" y="326" width="510" height="2" fill="#20dfff" opacity=".8"/>
+</svg>
