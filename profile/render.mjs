@@ -50,7 +50,10 @@ function languageSection() {
   const y = 435;
   const languages = data.languages?.available ? data.languages.items : [];
   const top = languages.slice(0, 5);
-  const remainder = languages.slice(5).reduce((sum, item) => sum + item.percent, 0);
+  const remainderBytes = languages.slice(5).reduce((sum, item) => sum + Number(item.bytes || 0), 0);
+  const remainder = data.languages?.totalBytes
+    ? Math.round((remainderBytes / data.languages.totalBytes) * 1000) / 10
+    : 0;
   if (remainder > 0.05) top.push({ name: "Other", percent: remainder });
   const colors = ["#20cfff", "#168de1", "#44e0b8", "#796cff", "#f1b64a", "#37526e"];
   let output = [

@@ -17,22 +17,22 @@
     {
       "repo": "ContextFlow-agent",
       "name": "ContextFlow",
-      "description": "A multi-agent consensus project exploring context consistency and hallucination checks."
+      "description": "A multi-agent consensus engine focused on agent divergence, context drift and conflict review."
     },
     {
       "repo": "Sentinal-Ai",
-      "name": "Sentinal-Ai",
-      "description": "A computer vision project focused on industrial safety monitoring."
+      "name": "SentinelAI",
+      "description": "An industrial safety platform combining real-time vision, risk scoring and an LLM copilot."
     },
     {
       "repo": "Placemate-Ai",
       "name": "PlaceMateAI",
-      "description": "A placement preparation platform with interview practice and AI-supported learning."
+      "description": "An interactive placement learning platform with career roadmaps and interview practice."
     },
     {
       "repo": "PDF-RAG-CHATBOT",
       "name": "PDF RAG Chatbot",
-      "description": "A retrieval-augmented assistant for asking questions about PDF documents."
+      "description": "A multi-PDF assistant with semantic retrieval and source citations."
     }
   ],
   "experience": [

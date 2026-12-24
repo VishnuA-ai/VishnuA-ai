@@ -28,10 +28,10 @@ Dashboard data comes from GitHub's public profile, repository, language and cont
 
 | Project | Focus |
 |---|---|
-| [ContextFlow-agent](https://github.com/VishnuA-ai/ContextFlow-agent) | Multi-agent consensus project exploring context consistency and hallucination checks. |
-| [Sentinal-Ai](https://github.com/VishnuA-ai/Sentinal-Ai) | Computer vision project focused on industrial safety monitoring. |
-| [Placemate-Ai](https://github.com/VishnuA-ai/Placemate-Ai) | Placement preparation platform with interview practice and AI-supported learning. |
-| [PDF-RAG-CHATBOT](https://github.com/VishnuA-ai/PDF-RAG-CHATBOT) | Retrieval-augmented assistant for asking questions about PDF documents. |
+| [ContextFlow-agent](https://github.com/VishnuA-ai/ContextFlow-agent) | Multi-agent consensus engine focused on agent divergence, context drift and conflict review. |
+| [SentinelAI · Sentinal-Ai](https://github.com/VishnuA-ai/Sentinal-Ai) | Industrial safety platform combining real-time vision, risk scoring and an LLM copilot. |
+| [PlaceMateAI · Placemate-Ai](https://github.com/VishnuA-ai/Placemate-Ai) | Interactive placement learning platform with career roadmaps and interview practice. |
+| [PDF-RAG-CHATBOT](https://github.com/VishnuA-ai/PDF-RAG-CHATBOT) | Multi-PDF assistant with semantic retrieval and source citations. |
 
 ## Experience
 
