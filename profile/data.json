@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T07:21:27.157Z",
+  "fetchedAt": "2026-12-24T07:28:44.519Z",
   "username": "VishnuA-ai",
   "period": {
     "start": "2025-12-25",
@@ -16,9 +16,9 @@
   },
   "contributions": {
     "total": 81,
-    "commits": null,
-    "issues": null,
-    "pullRequests": null,
+    "commits": 47,
+    "issues": 0,
+    "pullRequests": 0,
     "currentStreak": 0,
     "longestStreak": 2,
     "longestStart": "2026-05-22",
@@ -1485,13 +1485,60 @@
         "count": 0
       }
     ],
-    "source": "GitHub public contribution calendar",
+    "source": "GitHub GraphQL contribution calendar",
     "error": null
   },
   "languages": {
-    "available": false,
-    "reason": "Some repository language responses were unavailable.",
-    "items": []
+    "available": true,
+    "totalBytes": 1923508,
+    "repositoryCount": 33,
+    "items": [
+      {
+        "name": "TypeScript",
+        "bytes": 816368,
+        "percent": 42.4
+      },
+      {
+        "name": "Python",
+        "bytes": 735445,
+        "percent": 38.2
+      },
+      {
+        "name": "HTML",
+        "bytes": 185501,
+        "percent": 9.6
+      },
+      {
+        "name": "CSS",
+        "bytes": 127808,
+        "percent": 6.6
+      },
+      {
+        "name": "JavaScript",
+        "bytes": 54078,
+        "percent": 2.8
+      },
+      {
+        "name": "Dockerfile",
+        "bytes": 2262,
+        "percent": 0.1
+      },
+      {
+        "name": "Shell",
+        "bytes": 1450,
+        "percent": 0.1
+      },
+      {
+        "name": "Mako",
+        "bytes": 546,
+        "percent": 0
+      },
+      {
+        "name": "Procfile",
+        "bytes": 50,
+        "percent": 0
+      }
+    ]
   },
   "projects": [
     {
