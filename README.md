@@ -1,94 +1,71 @@
-<!--
-  VishnuA-ai profile README — electric blue edition
-  Live statistics are rendered from GitHub-backed services; no metrics are hard-coded.
--->
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06101f,50:09294a,100:00c8ff&height=8&section=header" width="100%" alt="" />
-  <br/>
-
-  <img src="https://raw.githubusercontent.com/VishnuA-ai/VishnuA-ai/profile/electric-blue-v2/assets/hero.svg" width="100%" alt="Vishnu A — Applied AI Engineer and Agentic AI Builder" />
-
-  <p>
-    <a href="https://github.com/VishnuA-ai"><img src="https://img.shields.io/badge/GitHub-VishnuA--ai-07182c?style=for-the-badge&logo=github&logoColor=58d8ff" alt="GitHub"/></a>
-    <a href="https://www.linkedin.com/in/vishnuaitech"><img src="https://img.shields.io/badge/LinkedIn-vishnuaitech-07182c?style=for-the-badge&logo=linkedin&logoColor=58d8ff" alt="LinkedIn"/></a>
-    <a href="mailto:ayyappanvishnu74@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-07182c?style=for-the-badge&logo=gmail&logoColor=58d8ff" alt="Email"/></a>
-  </p>
+  <img src="https://raw.githubusercontent.com/VishnuA-ai/VishnuA-ai/profile/electric-blue-v2/assets/hero.svg" width="100%" alt="Electric-blue pixel-grid profile header for Vishnu A, an AI and Data Science undergraduate building AI systems" />
 </div>
 
-## <img src="https://img.shields.io/badge/01-ABOUT-07182c?style=flat-square&labelColor=07182c&color=00bfff" alt="01 About"/>
+<p align="center">
+  <a href="https://github.com/VishnuA-ai"><img src="https://img.shields.io/badge/GitHub-VishnuA--ai-07182c?style=for-the-badge&logo=github&logoColor=58d8ff" alt="GitHub profile" /></a>
+  <a href="https://www.linkedin.com/in/vishnuaitech"><img src="https://img.shields.io/badge/LinkedIn-vishnuaitech-07182c?style=for-the-badge&logo=linkedin&logoColor=58d8ff" alt="LinkedIn profile" /></a>
+  <a href="mailto:ayyappanvishnu74@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-07182c?style=for-the-badge&logo=gmail&logoColor=58d8ff" alt="Email Vishnu" /></a>
+</p>
 
-I'm **Vishnu A**, an Artificial Intelligence & Data Science undergraduate at Karpagam Academy of Higher Education, Coimbatore, India. I build practical AI products with a focus on **Agentic AI, LLM applications, RAG systems and applied machine learning**.
+## About
 
-- Building multi-agent systems and AI-powered products.
-- Exploring LLMOps, MLOps, model serving and production AI workflows.
-- Interested in turning research ideas into useful, reliable software.
-- Founder of **Techvyn Builders** — an early-stage community and edtech initiative.
+I'm **Vishnu A**, an Artificial Intelligence and Data Science undergraduate at Karpagam Academy of Higher Education in Coimbatore, India. I work on practical AI products, especially **LLM applications, retrieval-augmented generation, multi-agent workflows and applied machine learning**.
 
-## <img src="https://img.shields.io/badge/02-ENGINEERING_STACK-07182c?style=flat-square&labelColor=07182c&color=00bfff" alt="02 Engineering stack"/>
+- B.Tech in Artificial Intelligence & Data Science (2024–2028)
+- Interested in building reliable AI products from prototype through deployment
+- Current focus: agent orchestration, RAG, computer vision, Python and FastAPI
 
-<div align="center">
+## GitHub dashboard
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,js,nodejs,docker,kubernetes,aws,git,github,postgres,mysql,linux&theme=dark" alt="Technology stack" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/VishnuA-ai/VishnuA-ai/profile/electric-blue-v2/assets/dashboard.svg" width="100%" alt="GitHub profile dashboard for Vishnu A: public repository totals, followers, rolling 12-month contribution calendar and streaks, aggregated programming-language shares, and links to four featured repositories" />
+</p>
 
-</div>
+Dashboard data comes from GitHub's public profile, repository, language and contribution APIs. Contribution, commit, pull request and issue counts are for the rolling 12-month window shown on the dashboard. Public repository stars and forks are summed across owned public repositories. Language percentages use GitHub's aggregated language byte counts across owned, non-fork public repositories. A value appears as N/A if GitHub does not return that data.
 
-**Focus areas:** Python · FastAPI · LLMs · RAG · Agentic AI · Computer Vision · NLP · AWS · Docker · REST APIs
+## Selected projects
 
-## <img src="https://img.shields.io/badge/03-FEATURED_PROJECTS-07182c?style=flat-square&labelColor=07182c&color=00bfff" alt="03 Featured projects"/>
-
-| Project | Engineering focus |
+| Project | Focus |
 |---|---|
-| [ContextFlow-agent](https://github.com/VishnuA-ai/ContextFlow-agent) | Multi-agent consensus engine exploring context drift detection and coordinated agent reasoning. |
-| [PDF-RAG-CHATBOT](https://github.com/VishnuA-ai/PDF-RAG-CHATBOT) | Conversational retrieval-augmented generation over PDF documents. |
-| [Sentinal-Ai](https://github.com/VishnuA-ai/Sentinal-Ai) | Computer-vision-based industrial safety and risk-monitoring project. |
-| [fabmind](https://github.com/VishnuA-ai/fabmind) | AI-focused manufacturing project. |
+| [ContextFlow-agent](https://github.com/VishnuA-ai/ContextFlow-agent) | Multi-agent consensus project exploring context consistency and hallucination checks. |
+| [Sentinal-Ai](https://github.com/VishnuA-ai/Sentinal-Ai) | Computer vision project focused on industrial safety monitoring. |
+| [Placemate-Ai](https://github.com/VishnuA-ai/Placemate-Ai) | Placement preparation platform with interview practice and AI-supported learning. |
+| [PDF-RAG-CHATBOT](https://github.com/VishnuA-ai/PDF-RAG-CHATBOT) | Retrieval-augmented assistant for asking questions about PDF documents. |
 
-<div align="center">
-  <a href="https://github.com/VishnuA-ai/ContextFlow-agent"><img src="https://img.shields.io/github/stars/VishnuA-ai/ContextFlow-agent?style=for-the-badge&logo=github&label=ContextFlow&color=087fbd&labelColor=07182c" alt="ContextFlow stars"/></a>
-  <a href="https://github.com/VishnuA-ai/PDF-RAG-CHATBOT"><img src="https://img.shields.io/github/stars/VishnuA-ai/PDF-RAG-CHATBOT?style=for-the-badge&logo=github&label=PDF%20RAG&color=087fbd&labelColor=07182c" alt="PDF RAG stars"/></a>
-  <a href="https://github.com/VishnuA-ai/Sentinal-Ai"><img src="https://img.shields.io/github/stars/VishnuA-ai/Sentinal-Ai?style=for-the-badge&logo=github&label=Sentinal%20AI&color=087fbd&labelColor=07182c" alt="Sentinal AI stars"/></a>
-  <a href="https://github.com/VishnuA-ai/fabmind"><img src="https://img.shields.io/github/stars/VishnuA-ai/fabmind?style=for-the-badge&logo=github&label=FabMind&color=087fbd&labelColor=07182c" alt="FabMind stars"/></a>
-</div>
+## Experience
 
-## <img src="https://img.shields.io/badge/04-GITHUB_ANALYTICS-07182c?style=flat-square&labelColor=07182c&color=00bfff" alt="04 GitHub analytics"/>
+| Role | Organisation | Period |
+|---|---|---|
+| Trainee AI Engineer | Skandix | Jun 2026 – Jul 2026 |
+| Data Analyst Intern | Gateway Solutions | Jan 2026 – Feb 2026 |
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=VishnuA-ai&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=36cfff&icon_color=36cfff&text_color=c5d8eb&ring_color=00bfff" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=VishnuA-ai&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true&title_color=087fbd&icon_color=087fbd" />
-    <img src="https://github-readme-stats.vercel.app/api?username=VishnuA-ai&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=36cfff&icon_color=36cfff&text_color=c5d8eb" height="180" alt="GitHub statistics"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=VishnuA-ai&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=36cfff&text_color=c5d8eb" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=VishnuA-ai&layout=compact&langs_count=8&theme=default&hide_border=true&title_color=087fbd" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VishnuA-ai&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=36cfff&text_color=c5d8eb" height="180" alt="Most used programming languages"/>
-  </picture>
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=VishnuA-ai&theme=transparent&hide_border=true&ring=00BFFF&fire=00BFFF&currStreakLabel=36CFFF&sideLabels=9DB7CE&dates=7895AE" width="95%" alt="GitHub contribution streak"/>
-  <br/>
-  <img src="https://ghchart.rshah.org/00bfff/VishnuA-ai" width="95%" alt="GitHub contribution calendar"/>
-</div>
+## Certifications
 
-> **Data note:** GitHub's public profile and contribution services provide these live cards. Private contribution counts depend on your GitHub profile visibility settings and the external stats provider's supported access. Pull-request and issue counts are not hard-coded into this README.
+| Certification | Issuer |
+|---|---|
+| Introduction to Model Context Protocol | Anthropic |
+| Claude Code in Action | Anthropic |
+| Introduction to Agent Skills | Anthropic |
+| Gen AI 101 | FutureSkills Prime / NASSCOM IT-ITeS SSC |
+| Generative AI Fluency | FutureSkills Prime / NASSCOM IT-ITeS SSC |
+| Data Science · Power BI for Data Analysis | Infosys Springboard (Oct 2025) |
+| GenAI Powered Data Analytics | Tata Group · Forage (Feb 2026) |
+| Technology Risk Simulation | Ernst & Young · Forage (Feb 2026) |
 
-## <img src="https://img.shields.io/badge/05-CURRENT_FOCUS-07182c?style=flat-square&labelColor=07182c&color=00bfff" alt="05 Current focus"/>
+## Skills
 
-- Agentic AI architectures and multi-agent orchestration
-- Production-ready LLM and RAG applications
-- FastAPI, async Python and backend engineering
-- MLOps, LLMOps and AWS deployment
+| Area | Tools and topics |
+|---|---|
+| Prompt engineering & LLMs | Prompt design, system prompts, RAG, vector embeddings, LLM integration, AI agents, multi-agent orchestration, Hugging Face Transformers |
+| AI & machine learning | Machine learning, deep learning, NLP, BERT, computer vision, YOLOv8, sentiment analysis, pose estimation |
+| Data science | Data analysis, EDA, feature engineering, data visualization, predictive modelling, business intelligence |
+| Programming | Python, JavaScript, SQL, HTML, CSS |
+| Frameworks & libraries | TensorFlow, Keras, scikit-learn, OpenCV, MediaPipe, NLTK, NumPy, Pandas, Flask, React, FastAPI |
+| Tools & platforms | MySQL, SQLite, Power BI, Git, GitHub, Docker, Jupyter, Google Colab, VS Code, Streamlit Cloud, GCP, AWS Bedrock |
 
-## <img src="https://img.shields.io/badge/06-CONNECT-07182c?style=flat-square&labelColor=07182c&color=00bfff" alt="06 Connect"/>
+## Connect
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/vishnuaitech"><img src="https://img.shields.io/badge/LinkedIn-Connect-07182c?style=for-the-badge&logo=linkedin&logoColor=36cfff" alt="LinkedIn"/></a>
-  <a href="mailto:ayyappanvishnu74@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-07182c?style=for-the-badge&logo=gmail&logoColor=36cfff" alt="Email"/></a>
-  <a href="https://github.com/VishnuA-ai"><img src="https://img.shields.io/badge/GitHub-Follow-07182c?style=for-the-badge&logo=github&logoColor=36cfff" alt="GitHub"/></a>
-</div>
+[LinkedIn](https://www.linkedin.com/in/vishnuaitech) · [GitHub](https://github.com/VishnuA-ai) · [ayyappanvishnu74@gmail.com](mailto:ayyappanvishnu74@gmail.com)
 
-<div align="center">
-  <sub>Building useful AI. Learning in public. Shipping with purpose.</sub>
-  <br/>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c8ff,50:09294a,100:06101f&height=6&section=footer" width="100%" alt=""/>
-</div>
+<p align="center"><sub>Building useful AI. Learning in public. Shipping with purpose.</sub></p>

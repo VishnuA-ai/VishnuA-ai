@@ -1,0 +1,59 @@
+name: Refresh profile dashboard
+
+on:
+  push:
+    branches:
+      - profile/electric-blue-v2
+    paths:
+      - README.md
+      - profile/config.json
+      - profile/fetch.mjs
+      - profile/render.mjs
+      - .github/workflows/profile-dashboard.yml
+  workflow_dispatch:
+  schedule:
+    - cron: "17 9 * * *"
+      timezone: Asia/Kolkata
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-dashboard
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/profile/electric-blue-v2' || (github.event_name == 'schedule' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the preview branch
+        uses: actions/checkout@v7
+        with:
+          ref: profile/electric-blue-v2
+          persist-credentials: true
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Fetch current GitHub data
+        run: node profile/fetch.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Render the dashboard
+        run: node profile/render.mjs
+
+      - name: Commit generated profile data to the preview branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/data.json assets/dashboard.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh GitHub profile dashboard"
+            git push origin HEAD:refs/heads/profile/electric-blue-v2
+          else
+            echo "Dashboard data has not changed."
+          fi

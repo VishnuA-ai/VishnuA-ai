@@ -1,0 +1,110 @@
+{
+  "githubUsername": "VishnuA-ai",
+  "name": "Vishnu A",
+  "headline": "AI & DATA SCIENCE UNDERGRADUATE",
+  "tagline": "Building LLM applications, RAG systems and multi-agent workflows.",
+  "location": "Coimbatore, India",
+  "linkedin": "https://www.linkedin.com/in/vishnuaitech",
+  "email": "ayyappanvishnu74@gmail.com",
+  "education": "B.Tech in Artificial Intelligence & Data Science, Karpagam Academy of Higher Education (2024–2028)",
+  "focus": [
+    "Agentic AI and multi-agent orchestration",
+    "LLM applications and retrieval-augmented generation",
+    "Applied machine learning and computer vision",
+    "Python, FastAPI and product engineering"
+  ],
+  "projects": [
+    {
+      "repo": "ContextFlow-agent",
+      "name": "ContextFlow",
+      "description": "A multi-agent consensus project exploring context consistency and hallucination checks."
+    },
+    {
+      "repo": "Sentinal-Ai",
+      "name": "Sentinal-Ai",
+      "description": "A computer vision project focused on industrial safety monitoring."
+    },
+    {
+      "repo": "Placemate-Ai",
+      "name": "PlaceMateAI",
+      "description": "A placement preparation platform with interview practice and AI-supported learning."
+    },
+    {
+      "repo": "PDF-RAG-CHATBOT",
+      "name": "PDF RAG Chatbot",
+      "description": "A retrieval-augmented assistant for asking questions about PDF documents."
+    }
+  ],
+  "experience": [
+    {
+      "role": "Trainee AI Engineer",
+      "organization": "Skandix",
+      "period": "Jun 2026 – Jul 2026"
+    },
+    {
+      "role": "Data Analyst Intern",
+      "organization": "Gateway Solutions",
+      "period": "Jan 2026 – Feb 2026"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Introduction to Model Context Protocol",
+      "issuer": "Anthropic"
+    },
+    {
+      "name": "Claude Code in Action",
+      "issuer": "Anthropic"
+    },
+    {
+      "name": "Introduction to Agent Skills",
+      "issuer": "Anthropic"
+    },
+    {
+      "name": "Gen AI 101",
+      "issuer": "FutureSkills Prime / NASSCOM IT-ITeS SSC"
+    },
+    {
+      "name": "Generative AI Fluency",
+      "issuer": "FutureSkills Prime / NASSCOM IT-ITeS SSC"
+    },
+    {
+      "name": "Data Science · Power BI for Data Analysis",
+      "issuer": "Infosys Springboard (Oct 2025)"
+    },
+    {
+      "name": "GenAI Powered Data Analytics",
+      "issuer": "Tata Group · Forage (Feb 2026)"
+    },
+    {
+      "name": "Technology Risk Simulation",
+      "issuer": "Ernst & Young · Forage (Feb 2026)"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Prompt engineering & LLMs",
+      "items": "Prompt design, system prompts, RAG, vector embeddings, LLM integration, AI agents, multi-agent orchestration, Hugging Face Transformers"
+    },
+    {
+      "category": "AI & machine learning",
+      "items": "Machine learning, deep learning, NLP, BERT, computer vision, YOLOv8, sentiment analysis, pose estimation"
+    },
+    {
+      "category": "Data science",
+      "items": "Data analysis, EDA, feature engineering, data visualization, predictive modelling, business intelligence"
+    },
+    {
+      "category": "Programming",
+      "items": "Python, JavaScript, SQL, HTML, CSS"
+    },
+    {
+      "category": "Frameworks & libraries",
+      "items": "TensorFlow, Keras, scikit-learn, OpenCV, MediaPipe, NLTK, NumPy, Pandas, Flask, React, FastAPI"
+    },
+    {
+      "category": "Tools & platforms",
+      "items": "MySQL, SQLite, Power BI, Git, GitHub, Docker, Jupyter, Google Colab, VS Code, Streamlit Cloud, GCP, AWS Bedrock"
+    }
+  ]
+}
