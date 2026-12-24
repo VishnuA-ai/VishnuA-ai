@@ -71,7 +71,7 @@ function languageSection() {
   const barWidth = 1090;
   for (let index = 0; index < top.length; index += 1) {
     const item = top[index];
-    const width = index === top.length - 1 ? Math.max(0, 1144 - barX) : (barWidth * item.percent) / 100;
+    const width = (barWidth * item.percent) / 100;
     output.push("<rect x=\"" + barX.toFixed(1) + "\" y=\"" + (y + 36) + "\" width=\"" + Math.max(1, width).toFixed(1) + "\" height=\"10\" rx=\"3\" fill=\"" + colors[Math.min(index, colors.length - 1)] + "\"/>");
     const label = item.name + " " + item.percent.toFixed(1) + "%";
     const labelX = 54 + (1090 * index) / top.length;

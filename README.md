@@ -22,7 +22,7 @@ I'm **Vishnu A**, an Artificial Intelligence and Data Science undergraduate at K
   <img src="https://raw.githubusercontent.com/VishnuA-ai/VishnuA-ai/profile/electric-blue-v2/assets/dashboard.svg" width="100%" alt="GitHub profile dashboard for Vishnu A: public repository totals, followers, rolling 12-month contribution calendar and streaks, aggregated programming-language shares, and links to four featured repositories" />
 </p>
 
-Dashboard data comes from GitHub's public profile, repository, language and contribution APIs. Contribution, commit, pull request and issue counts are for the rolling 12-month window shown on the dashboard. Public repository stars and forks are summed across owned public repositories. Language percentages use GitHub's aggregated language byte counts across owned, non-fork public repositories. A value appears as N/A if GitHub does not return that data.
+Dashboard data comes from GitHub's public profile, repository, language and contribution APIs. Contribution, commit, pull request and issue counts are for the rolling 12-month window shown on the dashboard. Public repository stars and forks are summed across owned public repositories. Language percentages use GitHub's aggregated language byte counts across owned, non-fork public repositories and are rounded to one decimal place. A value appears as N/A if GitHub does not return that data.
 
 ## Selected projects
 
